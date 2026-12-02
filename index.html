@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f2efe6">
+  <title>کافه دارچین | منو</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header wrap">
+    <a class="brand" href="#" aria-label="کافه دارچین، صفحه اصلی">
+      <span class="brand-mark">د</span>
+      <span>دارچین<small>کافه‌خانه</small></span>
+    </a>
+
+    <nav class="main-nav" aria-label="ناوبری اصلی">
+      <a href="#menu">منو</a>
+      <a href="#about">درباره ما</a>
+      <a href="#contact">تماس</a>
+    </nav>
+
+    <a class="header-cta" href="#menu">دیدن منو <span>↙</span></a>
+  </header>
+
+  <main>
+    <section class="hero wrap" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="eyebrow-dot"></span> قهوه تازه، حال خوب</p>
+        <h1 id="hero-title">یک فنجان<br>حالِ <span>خوب.</span></h1>
+        <p class="hero-description">
+          قهوه‌ات را انتخاب کن، گوشهٔ دنجت را پیدا کن؛
+          بقیه‌اش با ما.
+        </p>
+        <a class="round-link" href="#menu">
+          <span>منوی کافه</span>
+          <span class="round-arrow">↓</span>
+        </a>
+      </div>
+
+      <div class="hero-card" aria-label="پیشنهاد ویژه کافه">
+        <div class="hero-card-top">
+          <span>پیشنهاد امروز</span>
+          <span class="hero-spark">✳</span>
+        </div>
+        <div class="hero-card-number">۰۷</div>
+        <div class="hero-card-bottom">
+          <strong>لاته دارچین</strong>
+          <span>یک انتخاب گرم و خوش‌عطر</span>
+        </div>
+        <span class="hero-card-sticker">تازه<br>دم‌آوری‌شده</span>
+      </div>
+
+      <div class="hero-footer">
+        <span>قهوه خوب، بهانه نمی‌خواهد.</span>
+        <span>هر روز · ۸ صبح تا ۱۰ شب</span>
+      </div>
+    </section>
+
+    <div class="ticker" aria-hidden="true">
+      <div class="ticker-track">
+        <span>قهوه تازه</span><i>✳</i>
+        <span>شیرینی روز</span><i>✳</i>
+        <span>حال خوب</span><i>✳</i>
+        <span>قهوه تازه</span><i>✳</i>
+        <span>شیرینی روز</span><i>✳</i>
+        <span>حال خوب</span><i>✳</i>
+      </div>
+    </div>
+
+    <section class="menu-section wrap" id="menu" aria-labelledby="menu-title">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">انتخاب با شماست</p>
+          <h2 id="menu-title">منوی <span>کافه</span></h2>
+        </div>
+        <p class="section-note">از یک اسپرسوی ساده تا یک عصرانهٔ مفصل.</p>
+      </div>
+
+      <div class="menu-tools">
+        <div class="filters" role="group" aria-label="فیلتر دسته‌بندی منو">
+          <button class="filter-button is-active" type="button" data-filter="all" aria-pressed="true">
+            همه
+          </button>
+          <button class="filter-button" type="button" data-filter="hot" aria-pressed="false">
+            قهوه گرم
+          </button>
+          <button class="filter-button" type="button" data-filter="cold" aria-pressed="false">
+            نوشیدنی سرد
+          </button>
+          <button class="filter-button" type="button" data-filter="sweet" aria-pressed="false">
+            شیرینی
+          </button>
+        </div>
+
+        <label class="search-box">
+          <span class="visually-hidden">جست‌وجو در منو</span>
+          <input id="menuSearch" type="search" placeholder="دنبال چی می‌گردی؟">
+          <span aria-hidden="true">⌕</span>
+        </label>
+      </div>
+
+      <div class="menu-grid" id="menuGrid" aria-live="polite"></div>
+      <p class="empty-message" id="emptyMessage" hidden>چیزی پیدا نشد؛ یک عبارت دیگر را امتحان کنید.</p>
+    </section>
+
+    <section class="about-band wrap" id="about">
+      <span class="about-symbol" aria-hidden="true">✳</span>
+      <div>
+        <p class="eyebrow">یک مکث کوچک</p>
+        <h2>برای لحظه‌هایی<br>که مالِ <span>خودت</span> هستند.</h2>
+      </div>
+      <p class="about-copy">
+        دانه‌های تازه، مواد اولیهٔ خوب و یک فضای ساده برای قرارهای کوتاه و طولانی.
+      </p>
+    </section>
+  </main>
+
+  <footer class="site-footer wrap" id="contact">
+    <a class="brand footer-brand" href="#">
+      <span class="brand-mark">د</span>
+      <span>دارچین<small>کافه‌خانه</small></span>
+    </a>
+    <p>تهران، خیابان نمونه، پلاک ۱۲</p>
+    <a href="tel:+982100000000">۰۲۱-۰۰۰۰-۰۰۰۰</a>
+    <span class="footer-hours">هر روز، ۸:۰۰ تا ۲۲:۰۰</span>
+  </footer>
+</body>
+</html>
